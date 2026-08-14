@@ -1,0 +1,9 @@
+# This repository publishes ONLY the curated field guide: README.md + assets/.
+# The raw SQLite database and all derived/internal files stay LOCAL and out of git.
+# Allowlist approach so nothing sensitive (the DB, any file naming a private source)
+# can ever be swept into a commit by accident.
+
+/*
+!README.md
+!assets/
+!.gitignore

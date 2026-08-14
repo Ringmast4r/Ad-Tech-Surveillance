@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Ad-Tech Surveillance">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080808"/>
+      <stop offset="0.42" stop-color="#3b0f04"/>
+      <stop offset="0.74" stop-color="#9a3412"/>
+      <stop offset="1" stop-color="#c2410c"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="0.55" stop-color="#ea580c"/>
+      <stop offset="1" stop-color="#9a3412"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#c2410c" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="250" fill="url(#bg)"/>
+  <rect width="1200" height="250" fill="url(#dots)"/>
+
+  <path d="M0,196 C150,166 300,224 450,196 C600,168 750,224 900,196 C1050,170 1150,208 1200,196 L1200,250 L0,250 Z"
+        fill="url(#wave)" opacity="0.85"/>
+  <path d="M0,214 C170,190 320,240 470,214 C620,190 780,238 930,214 C1060,194 1150,222 1200,214 L1200,250 L0,250 Z"
+        fill="#000000" opacity="0.30"/>
+
+  <text x="600" y="96" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="66" font-weight="800" letter-spacing="2" fill="#ffffff">AD-TECH SURVEILLANCE</text>
+
+  <rect x="440" y="118" width="320" height="2" fill="url(#rule)"/>
+
+  <text x="600" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="18" font-weight="600" fill="#fed7aa">Advertising Intelligence (ADINT) // The commercial location-data pipeline</text>
+  <text x="600" y="174" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="18" font-weight="400" fill="#fdba74">that became the largest warrantless surveillance apparatus in history</text>
+
+  <text x="600" y="210" text-anchor="middle" font-family="Consolas, Menlo, monospace"
+        font-size="12.5" font-weight="600" letter-spacing="3" fill="#111111">RTB &#183; BIDSTREAM &#183; MAID &#183; SDK &#183; PATTERN-OF-LIFE</text>
+</svg>

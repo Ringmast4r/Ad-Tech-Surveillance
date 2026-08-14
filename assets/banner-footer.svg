@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Document. Archive. Accountability.">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c2410c"/>
+      <stop offset="0.3" stop-color="#9a3412"/>
+      <stop offset="0.7" stop-color="#3b0f04"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="fwave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#9a3412"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="150" fill="url(#fbg)"/>
+  <path d="M0,54 C150,80 300,26 450,54 C600,82 750,28 900,54 C1050,80 1150,40 1200,54 L1200,0 L0,0 Z"
+        fill="url(#fwave)" opacity="0.75"/>
+  <path d="M0,38 C170,64 320,14 470,38 C620,62 780,16 930,38 C1060,58 1150,30 1200,38 L1200,0 L0,0 Z"
+        fill="#000000" opacity="0.25"/>
+  <text x="600" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="21" font-weight="700" letter-spacing="6" fill="#ffffff">DOCUMENT &#183; ARCHIVE &#183; ACCOUNTABILITY</text>
+</svg>
