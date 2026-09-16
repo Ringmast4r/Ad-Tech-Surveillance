@@ -1,5 +1,27 @@
 <div align="center">
 
+<img width="100%" alt="AD TECH SURVEILLANCE" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:9B4318&height=220&section=header&text=AD%20TECH%20SURVEILLANCE&fontSize=57&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=GitHub%20%7C%20Markdown%20%7C%20ADINT%20%7C%20Research&descSize=16&descAlignY=58"/>
+
+[`GitHub`](https://github.com/) [`Markdown`](https://www.markdownguide.org/) `ADINT` `Research` - ADINT: a field guide to ad-tech surveillance. How advertising data (MAID, RTB bidstream, SDK location) becomes warrantless intelligence.
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=9B4318&center=true&vCenter=true&multiline=true&repeat=true&width=950&height=90&lines=ADINT%3A+a+field+guide+to+ad-tech+surveillance%3BGitHub+%2F+Markdown+%2F+ADINT+%2F+Research)](https://git.io/typing-svg)
+
+<br>
+
+[![Project](https://img.shields.io/badge/Project-Ad--Tech--Surveillance-9B4318?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ringmast4r/Ad-Tech-Surveillance)
+[![Format](https://img.shields.io/badge/Format-Markdown-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ringmast4r/Ad-Tech-Surveillance/tree/main)
+
+[![Stars](https://img.shields.io/github/stars/Ringmast4r/Ad-Tech-Surveillance?style=flat-square&color=9B4318)](https://github.com/Ringmast4r/Ad-Tech-Surveillance/stargazers)
+[![Forks](https://img.shields.io/github/forks/Ringmast4r/Ad-Tech-Surveillance?style=flat-square&color=9B4318)](https://github.com/Ringmast4r/Ad-Tech-Surveillance/network/members)
+[![Repo Size](https://img.shields.io/github/repo-size/Ringmast4r/Ad-Tech-Surveillance?style=flat-square&color=9B4318)](https://github.com/Ringmast4r/Ad-Tech-Surveillance)
+[![Last Commit](https://img.shields.io/github/last-commit/Ringmast4r/Ad-Tech-Surveillance?style=flat-square&color=9B4318)](https://github.com/Ringmast4r/Ad-Tech-Surveillance/commits/main)
+
+</div>
+
+---
+
+<div align="center">
+
 <img width="100%" src="./assets/banner-header.svg" alt="Ad-Tech Surveillance"/>
 
 [![Focus](https://img.shields.io/badge/FOCUS-ADINT-c2410c?style=for-the-badge&labelColor=080808)](#what-this-is)
@@ -16,7 +38,8 @@ A field guide to the industry that repurposes advertising data (mobile ad IDs, r
 
 ---
 
-## What this is
+<a id="what-this-is"></a>
+## `> what_this_is`
 
 ```
 you@github:~$ cat ad-tech-surveillance.txt
@@ -34,9 +57,9 @@ Every phone running ad-supported apps is broadcasting where it is, thousands of 
 
 Read it as three things: a **map of the companies**, a **timeline of the receipts**, and a **glossary** that explains the machine in plain language.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:c2410c,100:080808&height=3&section=header"/>
 
-## How the pipeline works
+<a id="how-the-pipeline-works"></a>
+## `> how_the_pipeline_works`
 
 The surveillance is not a hack. It is the advertising system working exactly as designed.
 
@@ -52,9 +75,9 @@ The surveillance is not a hack. It is the advertising system working exactly as 
 
 The two supply channels are the **RTB bidstream** and **SDK location feeds**. Everything downstream is a question of who buys the exhaust.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,100:c2410c&height=2&section=header"/>
 
-## Inside real-time bidding
+<a id="inside-real-time-bidding"></a>
+## `> inside_real_time_bidding`
 
 Real-time bidding is the auction that runs every time an ad slot loads, and it is the single largest source of the location data in this market. The Irish Council for Civil Liberties measured it at roughly 294 billion bid broadcasts per day in the US and 197 billion in Europe, and calls RTB the biggest data breach ever recorded.
 
@@ -66,9 +89,9 @@ Real-time bidding is the auction that runs every time an ad slot loads, and it i
 
 **The attempts to close it.** The Google RTB settlement's RTB Control (live 2026) lets an opted-in user strip encrypted IDs, advertising IDs, IPs, and cookie-match data out of Google's bid requests and generalize the user agent, degrading targeting from behavioral to contextual. In Europe, courts ruled the TCF consent string is itself personal data processed without a valid legal basis. Both target the same thing: the person-level identifiers riding inside the bid request.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,100:c2410c&height=2&section=header"/>
 
-## The buy-versus-compel loophole
+<a id="the-buy-versus-compel-loophole"></a>
+## `> the_buy_versus_compel_loophole`
 
 The legal core of the whole business is one distinction. Under **Carpenter v. United States** (2018), the government needs a warrant to compel historical location records from a phone carrier. But the prevailing theory holds the Fourth Amendment applies only to compelled disclosure, so an agency that *buys* equivalent location data from a broker argues no search occurred. This is the **data broker loophole**, and DHS, ICE, CBP, IRS, the FBI, the Secret Service, and DoD components have all used it.
 
@@ -76,9 +99,9 @@ The ground is shifting. In **Chatrie v. United States** (2026-06-29) the Supreme
 
 Meanwhile a second bypass runs alongside it: the **Privacy Act of 1974** binds only databases the government itself maintains, so an agency that could not lawfully build a database of every American's movements simply rents one built by industry. Fourth Amendment avoided because the data is bought not compelled; Privacy Act avoided because the database is rented not owned.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,100:c2410c&height=3&section=header"/>
 
-## The players
+<a id="the-players"></a>
+## `> the_players`
 
 The full 423-organization roster is [below](#the-full-roster). These are the load-bearing names.
 
@@ -116,9 +139,9 @@ The same bidstream is for sale abroad, and several vendors productize it directl
 
 The blowback is documented. USCENTCOM has confirmed hostile actors buying commercial location data to target US personnel in theater, and the free "preview" datasets brokers hand out on marketplaces mean a foreign service need not even pay for the raw material.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:c2410c,100:f97316&height=2&section=header"/>
 
-## Glossary
+<a id="glossary"></a>
+## `> glossary`
 
 The core vocabulary. The full set of 195 terms lives in the local database; these are the load-bearing ones.
 
@@ -184,9 +207,9 @@ The core vocabulary. The full set of 195 terms lives in the local database; thes
 None of this stops the system; it raises the marginal cost of tracking a specific person. On iOS, disable tracking under Settings > Privacy > Tracking (kills the IDFA) and turn off Personalized Ads. On Android, delete the Advertising ID under Settings > Privacy > Ads. Avoid free flashlight, weather, prayer, QR, and VPN apps (highest SDK density) and prefer paid apps. Use Pi-hole or NextDNS to block known bidstream endpoints. Opt out of major brokers via DeleteMe, Optery, or Kanary. Politically, the only lever that closes the loophole is the Fourth Amendment Is Not For Sale Act.
 
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,100:c2410c&height=3&section=header"/>
 
-## The Full Roster
+<a id="the-full-roster"></a>
+## `> the_full_roster`
 
 All 423 organizations in the database, grouped by role. The `notes`, per-entity source links, and full histories live in the local source database; the descriptions below are the curated one-line identities.
 
@@ -648,9 +671,9 @@ All 423 organizations in the database, grouped by role. The `notes`, per-entity 
 | **The Record (Recorded Future News)** | United States | Broke the Flock Safety post-Chatrie pushback and the ALPR-as-next-target framing (2026-07-10). |
 | **PPC Land** | Unknown | Trade outlet covering programmatic advertising, DSPs/SSPs and ad tech policy, useful for industry-side detail on RTB litigation and TCF changes. |
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,100:c2410c&height=3&section=header"/>
 
-## Timeline of Receipts
+<a id="timeline-of-receipts"></a>
+## `> timeline_of_receipts`
 
 The 172 most consequential dated incidents (FTC actions, breaches, exposures, court rulings, and new laws) of 302 total events in the database, grouped by year. Upcoming compliance deadlines are included.
 
@@ -889,9 +912,9 @@ The 172 most consequential dated incidents (FTC actions, breaches, exposures, co
 |:--|:--|:--|
 | 2027-03-27 | **New Jersey data broker/collector registry becomes operative** Division of Consumer Affairs public registry of data brokers and data collectors goes live, 270 days after A5328 enactment; tiered registration fees then due. | Upcoming. |
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,100:c2410c&height=3&section=header"/>
 
-## Sources to Watch
+<a id="sources-to-watch"></a>
+## `> sources_to_watch`
 
 Outlets and researchers with live feeds worth monitoring to keep this current. The database tracks 146 sources in total.
 
@@ -927,9 +950,9 @@ Outlets and researchers with live feeds worth monitoring to keep this current. T
 | **The Citizen Lab** | University of Toronto lab researching surveillance vendors including ad-based geolocation systems | `https://citizenlab.ca/feed/` |
 | **Digiday** | DSP/SSP business moves (Xandr shutdown), cookies, ATT backlash, ID bridging vs spoofing explainers. | `https://digiday.com/feed/` |
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,100:080808&height=3&section=header"/>
 
-## Methodology and provenance
+<a id="methodology-and-provenance"></a>
+## `> methodology_and_provenance`
 
 This guide is built from a curated research database maintained as a long-term single source of truth on ad-tech surveillance. Entries come from primary sources wherever possible: FTC complaints and orders, court opinions, congressional letters, agency inspector-general reports, federal contract records, and the investigative reporting of the outlets listed above. Claims were cross-verified across independent sources before inclusion, and dates are given in ISO form where known.
 
@@ -937,18 +960,21 @@ The database itself (SQLite, with the full set of articles, events, concepts, an
 
 Coverage is US-heavy because the enforcement record, the government-purchase disclosures, and the strongest investigative reporting are US-centric, but the roster spans 49 countries and the pipeline is global.
 
-## How this is maintained
+<a id="how-this-is-maintained"></a>
+## `> how_this_is_maintained`
 
 New developments (enforcement actions, breaches, laws, newly named companies) are researched, cross-verified, and added to the source database, then this field guide is regenerated from it. The goal is a durable reference that stays current across years, not a one-time snapshot.
 
-## Related work
+<a id="related-work"></a>
+## `> related_work`
 
 | Repository | What it covers |
 |:--|:--|
 | [Surveillance-Industry](https://github.com/Ringmast4r/Surveillance-Industry) | Country-by-country field guide to the global surveillance-vendor industry ("Merchants of Surveillance") |
 | [surveillance-capabilities-map](https://github.com/Ringmast4r/surveillance-capabilities-map) | Interactive map of US police surveillance capabilities and contracts |
 
-## Use and disclaimer
+<a id="use-and-disclaimer"></a>
+## `> use_and_disclaimer`
 
 Research and educational use. Everything here is assembled from public reporting and public records. Nothing in this repository is legal advice. Company and agency conduct is described as reported by the cited public sources.
 
@@ -957,5 +983,13 @@ Research and educational use. Everything here is assembled from public reporting
 **Maintained by** [@Ringmast4r](https://github.com/Ringmast4r)
 
 <img width="100%" src="./assets/banner-footer.svg" alt="Document. Archive. Accountability."/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" alt="AD TECH SURVEILLANCE footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:9B4318,100:000000&height=120&section=footer&text=RINGMAST4R%20%2F%2F%20RESEARCH&fontSize=18&fontColor=ffffff&fontAlignY=65"/>
 
 </div>
