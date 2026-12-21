@@ -204,7 +204,7 @@ The core vocabulary. The full set of 195 terms lives in the local database; thes
 
 **Defensive countermeasures (partial, individual)**
 
-None of this stops the system; it raises the marginal cost of tracking a specific person. On iOS, disable tracking under Settings > Privacy > Tracking (kills the IDFA) and turn off Personalized Ads. On Android, delete the Advertising ID under Settings > Privacy > Ads. Avoid free flashlight, weather, prayer, QR, and VPN apps (highest SDK density) and prefer paid apps. Use Pi-hole or NextDNS to block known bidstream endpoints. Opt out of major brokers via DeleteMe, Optery, or Kanary. Politically, the only lever that closes the loophole is the Fourth Amendment Is Not For Sale Act.
+None of this stops the system; it raises the marginal cost of tracking a specific person. On iOS, disable tracking under Settings > Privacy > Tracking (kills the IDFA) and turn off Personalized Ads. On Android, delete the Advertising ID under Settings > Privacy > Ads. Avoid free flashlight, weather, prayer, QR, and VPN apps (highest SDK density) and prefer paid apps. Use Pi-hole or NextDNS to block known bidstream endpoints. Opt out of major brokers via DeleteMe, Optery, or Kanary. For a free local workflow, [f*ck Data Brokers](https://databrokers.dev/) prepares and optionally sends registry-based requests through your mailbox; it does not search broker sites or prove deletion, so review recipients and personal fields before sending. Politically, the only lever that closes the loophole is the Fourth Amendment Is Not For Sale Act.
 
 
 
